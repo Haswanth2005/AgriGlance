@@ -93,10 +93,6 @@ The application uses two main databases:
 - **pest_tracker/**: Pest tracking module
 - **crop_planner/**: Crop rotation planning module
 
-## Screenshots
-
-(Screenshots will be added here)
-
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
@@ -105,4 +101,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 - [OpenWeatherMap API](https://openweathermap.org/api) for weather data
 - [Font Awesome](https://fontawesome.com/) for icons
-- [Google Fonts](https://fonts.google.com/) for typography 
+- [Google Fonts](https://fonts.google.com/) for typography
